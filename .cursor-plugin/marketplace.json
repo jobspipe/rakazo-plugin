@@ -1,0 +1,16 @@
+{
+  "name": "jobspipe",
+  "owner": {
+    "name": "JobsPipe"
+  },
+  "metadata": {
+    "description": "JobsPipe plugins"
+  },
+  "plugins": [
+    {
+      "name": "jobspipe",
+      "source": "jobspipe",
+      "description": "Live job postings from 30+ job boards, ATS feeds and career sites, plus hiring signals, layoffs and company tech stacks, through the hosted JobsPipe MCP server."
+    }
+  ]
+}
