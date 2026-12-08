@@ -1,0 +1,21 @@
+{
+  "name": "jobspipe",
+  "displayName": "JobsPipe",
+  "version": "1.0.0",
+  "description": "Live job postings from 30+ job boards, ATS feeds and career sites, plus hiring signals, layoffs and company tech stacks, through the hosted JobsPipe MCP server.",
+  "author": {
+    "name": "JobsPipe"
+  },
+  "homepage": "https://jobspipe.dev",
+  "repository": "https://github.com/jobspipe/rakazo-plugin",
+  "license": "MIT",
+  "keywords": [
+    "jobspipe",
+    "jobspipe jobs",
+    "jobspipe hiring signals"
+  ],
+  "logo": "assets/logo.svg",
+  "skills": "./skills/",
+  "mcpServers": "mcp.json",
+  "category": "productivity"
+}
