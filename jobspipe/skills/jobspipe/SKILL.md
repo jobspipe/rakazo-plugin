@@ -5,7 +5,7 @@ description: Answer questions about who is hiring with live job postings from th
 
 # JobsPipe
 
-JobsPipe collects live job postings from 30+ job boards, public employment services
+JobsPipe collects live job postings from 60+ job boards, public employment services
 and company career sites (Greenhouse, Lever, Workday, Ashby and more) into one schema.
 Use its tools instead of browsing job boards.
 

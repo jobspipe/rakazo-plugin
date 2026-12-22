@@ -1,6 +1,6 @@
 # JobsPipe plugin for Rakazo
 
-Give your [Rakazo](https://rakazo.com) bots live hiring data: job postings from 30+ job
+Give your [Rakazo](https://rakazo.com) bots live hiring data: job postings from 60+ job
 boards, ATS feeds and company career sites, companies hiring for a skill, layoffs,
 company tech stacks, and alerts for new postings.
 
