@@ -23,10 +23,12 @@ Use its tools instead of browsing job boards.
   domain now. Use `resolve_technologies` to turn tool names into slugs for filters.
 - **Layoffs:** `search_layoffs`.
 - **Open research questions** ("which fintechs in Singapore are hiring data engineers?"):
-  `research_question`.
+  `research_question`, where the account has it. An answer with findings costs 500
+  credits, so ask the user first.
 - **Watch for new postings:** save the search with `create_signal`; manage it with
   `list_signals`, `update_signal` and `delete_signal`. Do not re-run a search on a
-  routine to poll; signals fire on new matches and cost no job credits.
+  routine to poll; signals fire on new matches only. Saving one is free and each match
+  it delivers costs 1 credit (free on some older plans), so keep the filters tight.
 
 ## Common jobs to be done
 
@@ -47,7 +49,8 @@ Use its tools instead of browsing job boards.
 ## Answer well
 
 1. Start narrow: a small `limit` and recent postings unless the user asks for more.
-   Every job returned spends a credit from the user's JobsPipe plan.
+   Searches spend credits from the user's JobsPipe plan: `search_jobs` costs 1 per job
+   returned, `search` 20 per call that returns postings.
 2. Link each posting you mention with the URL the tool returned. Quote company, title,
    location, salary when present and posting date. Never invent postings or salaries.
 3. For counts or trends, say how many results matched and over what window.
@@ -59,7 +62,9 @@ Use its tools instead of browsing job boards.
 
 ## Connection
 
-If tools are missing or return 401, ask the user to open **Integrations**, choose
-**Sign in** on the JobsPipe server and authorize with their JobsPipe account. The free
-plan needs no card. An API key (`jp_live_...` from https://jobspipe.dev/dashboard) also
-works as the server's access token under **Advanced**.
+If tools are missing or return 401, ask the user to open their client's MCP or plugin
+settings, sign in on the JobsPipe server and authorize with their JobsPipe account. The
+free plan needs no card. In Rakazo that is **Integrations**, then **Sign in**. Clients that
+cannot sign in can send an API key from https://jobspipe.dev/dashboard as a Bearer token;
+never ask the user to paste a key into the chat. Setup for each client:
+https://docs.jobspipe.dev/ai-agents/mcp
