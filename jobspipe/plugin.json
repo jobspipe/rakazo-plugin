@@ -1,8 +1,7 @@
 {
-  "$schema": "https://agent-plugins.org/schemas/1.1.0/plugin.schema.json",
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "jobspipe",
-  "displayName": "JobsPipe",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Live job postings from 60+ job boards, ATS feeds and career sites, plus hiring signals, layoffs and company tech stacks, through the hosted JobsPipe MCP server.",
   "author": {
     "name": "JobsPipe",
@@ -20,6 +19,5 @@
     "layoffs",
     "tech-stack",
     "mcp"
-  ],
-  "logo": "assets/logo.svg"
+  ]
 }

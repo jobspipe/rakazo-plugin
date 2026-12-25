@@ -6,7 +6,7 @@
     </linearGradient>
   </defs>
   <rect width="1024" height="1024" rx="225" fill="url(#g)"></rect>
-  <g transform="translate(192 224)">
+  <g transform="translate(164 176) scale(0.75)">
     <rect x="64" y="128" width="640" height="160" rx="80" fill="#ffffff" opacity="0.45"></rect>
     <rect x="224" y="368" width="640" height="160" rx="80" fill="#ffffff" opacity="0.78"></rect>
     <rect x="96" y="608" width="704" height="160" rx="80" fill="#ffffff"></rect>

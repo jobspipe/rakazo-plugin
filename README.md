@@ -1,20 +1,36 @@
-# JobsPipe plugin for Rakazo
+# JobsPipe Agent Plugin
 
-Give your [Rakazo](https://rakazo.com) bots live hiring data: job postings from 60+ job
+Give your agents live hiring data: job postings from 60+ job
 boards, ATS feeds and company career sites, companies hiring for a skill, layoffs,
 company tech stacks, and alerts for new postings.
 
 The plugin connects the hosted [JobsPipe MCP server](https://docs.jobspipe.dev/ai-agents/mcp)
-(`https://mcp.jobspipe.dev/mcp`) and adds a `jobspipe` skill that teaches bots which
+(`https://mcp.jobspipe.dev/mcp`) and adds a `jobspipe` skill that teaches agents which
 tool to use. No code from this repository runs.
 
+The [`jobspipe/`](jobspipe) folder is a portable
+[Agent Plugin](https://agent-plugins.org) (spec 1.0), so it is not tied to one client:
+
+| File | What it is |
+| --- | --- |
+| `plugin.json` | The portable manifest |
+| `mcp.json` | The hosted MCP server, with no key in it |
+| `skills/jobspipe/SKILL.md` | The skill |
+| `assets/icon.png`, `assets/icon.svg` | The icon |
+| `.grok-plugin/`, `.cursor-plugin/` | Manifests for clients that read their own format |
+
 ## Install
+
+In any [compatible client](https://agent-plugins.org/compatible-clients), install the plugin
+from the `jobspipe` folder of this repository, then sign in to the JobsPipe server when asked.
+
+### Rakazo
 
 1. In Rakazo, open **Integrations**, choose **+** → **From GitHub**, paste
    `https://github.com/jobspipe/rakazo-plugin/tree/main/jobspipe`, and choose **Preview**.
 2. Choose **Connect**, then **Add skills**.
 3. Choose **Sign in** on the JobsPipe server and authorize with your JobsPipe account.
-   New accounts start on the free plan (1,000 jobs a month, no card).
+   New accounts start on the free plan (1,000 credits, one time, no card).
 4. With a bot selected, choose **Use in this bot**.
 
 ### API key instead of OAuth
@@ -47,9 +63,13 @@ a job seeker, or a daily list of companies that started hiring for a role you se
 `list_signals`, `update_signal`, `delete_signal`, `get_account_info`, `upgrade_plan`,
 `give_feedback`.
 
-Searches draw credits from the connected JobsPipe plan (1 credit = 1 job returned).
-Signals cost no job credits. Pricing: https://jobspipe.dev/pricing
+Searches draw credits from the connected JobsPipe plan: `search_jobs` costs 1 credit per job
+returned and `search` 20 per call that returns postings. Saving a signal is free and each match
+it delivers costs 1 credit. Accounts opened or plans bought before 2026-10-22 may keep older
+rates. Prices per tool: https://docs.jobspipe.dev/ai-agents/mcp
+Plans: https://jobspipe.dev/pricing
 
 ## Support
 
-https://jobspipe.dev · https://docs.jobspipe.dev
+https://jobspipe.dev · https://docs.jobspipe.dev ·
+[Privacy](https://jobspipe.dev/privacy) · [Terms](https://jobspipe.dev/terms)
